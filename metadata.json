@@ -1,0 +1,6 @@
+{
+  "name": "F2S Civic Emergency OS",
+  "description": "An AI-powered Civic Emergency Operating System enabling citizens to report issues, and authorities to solve them using multi-agent intelligence.",
+  "requestFramePermissions": ["geolocation", "camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
